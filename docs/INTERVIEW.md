@@ -35,4 +35,4 @@
 
 What can a single duration number hide? This UK gilt research project compares an intermediate bond portfolio with a short-and-long combination using three actual government securities and historical Bank of England curves. On 22 September 2022 the two hypothetical portfolios had almost identical model values and parallel DV01. A preselected steepener produced a £3,550 gain in one and a £17,573 loss in the other. The local Python workstation lets a reader follow that difference back to named holdings, dated cash flows and individual key-rate exposures. The project includes published DMO examples, independent QuantLib comparisons and a reproducible run manifest. Scope: historical model valuation and scenario analysis.
 
-These descriptions refer to the delivered project. Describe your own implementation, review and AI assistance according to the work you personally perform.
+These descriptions refer to the delivered project.

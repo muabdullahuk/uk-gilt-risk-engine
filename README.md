@@ -88,3 +88,15 @@ python audit/replay_archive.py /path/to/Gilt_Verification_Data.zip
 The verifier reads the ZIP without extracting its paths, checks the original data against the release fingerprints and rebuilds both curves in temporary storage. It then reproduces the case and checks the full output digest. The reference steepener difference is £21,123.91, calculated as the intermediate portfolio change less the barbell change. Keep the ZIP outside Git.
 
 The separate browser check uses an artificial flat curve in a disposable directory. It checks navigation, a zero shock, error recovery, CSV export and a narrow viewport. It does not measure historical pricing accuracy. With Playwright and Chrome installed, run `python audit/offline_browser.py`. Set CHROMIUM to a Chrome executable if it is outside the default search path.
+
+## Independent pricing checks
+
+The independent-pricing job runs the settlement calendar and eligible settlement comparisons using QuantLib 1.40. To repeat them locally, use a separate Python 3.12 environment and run the following from the root.
+
+```bash
+python -m pip install -r requirements-validation.txt
+python audit/calendar_check.py
+python audit/lifetime_check.py
+```
+
+These checks cover date conventions, accrual and yield-based pricing. Historical curve replay is a separate check.

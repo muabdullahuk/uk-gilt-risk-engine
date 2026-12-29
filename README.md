@@ -76,3 +76,15 @@ Read-only research software. No brokerage, market-price feed, hosted service or 
 ### v1.0.1 quality audit
 
 See **reports/Gilt-Risk-Quality-Audit.md** for the extended financial checks and defects corrected after v1.0.0. Standard verification includes the QA regression tests. The release's saved portfolio study retains the original numerical output. Run the historical source version alongside its original manifest when reproducing v1.0.0. On a Git clone, reproduction verifies the input files against their recorded Git revision; the unpacked source tree uses file digests. The manifest is a consistency record, not a signed authenticity certificate.
+
+## Offline verification
+
+For a saved verification ZIP containing the original provider archive, index and two dated snapshots, run the following from a full clone after installing the requirements.
+
+```bash
+python audit/replay_archive.py /path/to/Gilt_Verification_Data.zip
+```
+
+The verifier reads the ZIP without extracting its paths, checks the original data against the release fingerprints and rebuilds both curves in temporary storage. It then reproduces the case and checks the full output digest. The reference steepener difference is £21,123.91, calculated as the intermediate portfolio change less the barbell change. Keep the ZIP outside Git.
+
+The separate browser check uses an artificial flat curve in a disposable directory. It checks navigation, a zero shock, error recovery, CSV export and a narrow viewport. It does not measure historical pricing accuracy. With Playwright and Chrome installed, run `python audit/offline_browser.py`. Set CHROMIUM to a Chrome executable if it is outside the default search path.

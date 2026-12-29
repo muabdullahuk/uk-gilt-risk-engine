@@ -3,3 +3,5 @@ state/
 __pycache__/
 *.pyc
 private/
+
+Gilt_Verification_Data*.zip

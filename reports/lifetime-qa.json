@@ -1,0 +1,32 @@
+[
+  {
+    "isin": "GB00BK5CVX03",
+    "settlements": 1491,
+    "price_checks": 5964,
+    "max_price_diff_regular": 1.2789769243681803e-13,
+    "max_price_diff_stub": 9.329642125521787e-08,
+    "max_accrued_diff": 1.111610803405938e-14,
+    "failed": 0,
+    "examples": []
+  },
+  {
+    "isin": "GB00BM8Z2T38",
+    "settlements": 2560,
+    "price_checks": 10240,
+    "max_price_diff_regular": 4.973799150320701e-13,
+    "max_price_diff_stub": 4.790428249634715e-07,
+    "max_accrued_diff": 1.1102230246251565e-14,
+    "failed": 0,
+    "examples": []
+  },
+  {
+    "isin": "GB00BJQWYH73",
+    "settlements": 5492,
+    "price_checks": 21968,
+    "max_price_diff_regular": 3.694822225952521e-13,
+    "max_price_diff_stub": 3.505994357055897e-07,
+    "max_accrued_diff": 1.107794411758789e-14,
+    "failed": 0,
+    "examples": []
+  }
+]

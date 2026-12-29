@@ -1,0 +1,11 @@
+{
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "architecture": "x86_64",
+  "python": "3.12.14",
+  "positions": 3,
+  "scenarios": 201,
+  "holding_scenario_pairs": 603,
+  "wall_seconds": 0.31139020199998413,
+  "cache": "warm parsed curve and schedules, single process",
+  "scope": "Full portfolio, seven key rates, yield solve and valuations per scenario; disk/network excluded"
+}

@@ -1,0 +1,1 @@
+Passed CLI validate/value, six scenario shapes, clean/yield inversion, trade/settlement conflict and pinned reproduction.

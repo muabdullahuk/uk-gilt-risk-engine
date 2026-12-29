@@ -1,0 +1,16 @@
+{
+  "Deterministic suite": "Passed · 21 tests",
+  "Primary examples": "Passed · 8 prices, 8 reverse yields, one published reopening accrual, 3 first coupon amounts, inclusive record example",
+  "Independent prices and accruals": "Passed · 57 QuantLib 1.40 comparisons · maximum absolute difference 4.2633e-13 GBP per £100",
+  "Settlement calendar": "Passed · 8,401 dates compared with QuantLib UK Settlement",
+  "Ingestion": "Passed · official HTTPS archive, idempotent repeat, failed import rollback, revision and recovery",
+  "Historical case": "Passed · pinned 22 and 27 September 2022 snapshots · retrospective frozen-date shock",
+  "Interface": "Passed · six Chromium views, custom/zero shock, CSV import/export, mobile-width layout",
+  "Reproduction": "Passed · fresh Debian x86-64 virtual environment, remote archive download, pinned manifest and backup restore",
+  "Failed release checks": "0 unresolved failures in executed checks; development discrepancies documented",
+  "Skipped or out of scope": "Long first coupons, non-conventional securities, existing-holder receivables and realised performance",
+  "Blocked": "Observed-price comparison lacks a rights-cleared, date-matched price input",
+  "Untested": "Physical Chromebook, ARM installation, hosted CI runner and future exceptional closures",
+  "Lifetime comparisons": "38,172 dirty prices and 9,543 accrued amounts against QuantLib 1.40",
+  "Independent scenario repricing": "549 cases across six observed curves, three settlement lags and three gilt issues"
+}

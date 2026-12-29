@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Gilt Research Desk</title><link rel="stylesheet" href="/app.css"><body>
+<header><div class="brand">Gilt Research Desk</div><span>UK sovereign fixed income</span></header>
+<main><nav aria-label="Views"></nav><section id="page" aria-live="polite"></section>
+<details id="inputs"><summary>Portfolio and scenario inputs</summary><form>
+<label>Holdings CSV<textarea id="csv" rows="5"></textarea></label><label>Import CSV <input id="file" type="file" accept=".csv"></label>
+<div class="fields"><label>Curve observation<input id="date" type="date" value="2022-09-22"></label><label>Buyer settlement<input id="settle" type="date" value="2022-09-22"></label>
+<label>Scenario<select id="scenario"><option>steepener</option><option>parallel</option><option>flattener</option><option>butterfly</option><option>historical</option><option>custom</option></select></label>
+<label>Parallel shock (bp)<input id="bp" type="number" value="100"></label><label>Historical end date<input id="later" type="date" value="2022-09-27"></label></div>
+<label>Custom shock [[tenor years, bp], …]<input id="pairs" value="[[0.5,-50],[10,0],[20,50],[40,50]]"></label>
+<button>Apply inputs</button> <button type="button" id="export">Export holdings CSV</button></form></details>
+<p id="error" role="alert"></p></main><footer>Local research workstation · GBP · Hypothetical new-buyer settlement</footer><script src="/app.js"></script></body></html>

@@ -1,0 +1,20 @@
+{
+  "holding_scenario_cases": 549,
+  "max_base_difference_gbp": 2.9103830456733704e-11,
+  "max_pnl_difference_gbp": 4.7407411329913884e-11,
+  "abs_tolerance_gbp": 1e-07,
+  "nominal_gbp": 100000,
+  "source_dates": [
+    "2021-12-02",
+    "2022-09-22",
+    "2022-09-27",
+    "2024-02-29",
+    "2025-01-22",
+    "2025-01-23"
+  ],
+  "settlement_lags_business_days": [
+    0,
+    1,
+    5
+  ]
+}

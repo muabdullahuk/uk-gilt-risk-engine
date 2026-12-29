@@ -1,0 +1,11 @@
+{
+  "verified": true,
+  "pins": {
+    "2022-09-22": "b1300f984e8ba584f7d4cda1e45a2c0453a3ed1dec460588cfaf3b2cf7daec34",
+    "2022-09-27": "7bb5736886586f8731f17032a175780da050961bbc9dea23082327e7d10d9dd6"
+  },
+  "match_residuals": {
+    "dirty_gbp": -0.0023941389517858624,
+    "curve_dv01_gbp_per_bp": 2.0386588630572078e-06
+  }
+}

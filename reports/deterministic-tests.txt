@@ -1,0 +1,26 @@
+test_calendar_final (test_bonds.Conventions.test_calendar_final) ... ok
+test_dmo_examples (test_bonds.Conventions.test_dmo_examples) ... ok
+test_dmo_reopening (test_bonds.Conventions.test_dmo_reopening) ... ok
+test_dmo_second_bond_and_inverse_matrix (test_bonds.Conventions.test_dmo_second_bond_and_inverse_matrix) ... ok
+test_first_coupon_and_leap (test_bonds.Conventions.test_first_coupon_and_leap) ... ok
+test_record_date (test_bonds.Conventions.test_record_date) ... ok
+test_roundtrip (test_bonds.Conventions.test_roundtrip) ... ok
+test_bad_inputs (test_portfolio.PortfolioTests.test_bad_inputs) ... ok
+test_curve_time_and_boundary (test_portfolio.PortfolioTests.test_curve_time_and_boundary) ... ok
+test_historical_repricing_and_holding_sum (test_portfolio.PortfolioTests.test_historical_repricing_and_holding_sum) ... ok
+test_keyrates_and_bumps (test_portfolio.PortfolioTests.test_keyrates_and_bumps) ... ok
+test_scale_weights_and_coverage (test_portfolio.PortfolioTests.test_scale_weights_and_coverage) ... ok
+test_settlement_pv (test_portfolio.PortfolioTests.test_settlement_pv) ... ok
+test_snapshot_versions (test_portfolio.PortfolioTests.test_snapshot_versions) ... ok
+test_valuation_precedes_issue (test_portfolio.PortfolioTests.test_valuation_precedes_issue) ... ok
+test_bom_and_tiny_nominal (test_release_qa.ReleaseChecks.test_bom_and_tiny_nominal) ... ok
+test_corrupt_archive_preserves_index (test_release_qa.ReleaseChecks.test_corrupt_archive_preserves_index) ... ok
+test_custom_pair_shape (test_release_qa.ReleaseChecks.test_custom_pair_shape) ... ok
+test_incomplete_manifest_rejected (test_release_qa.ReleaseChecks.test_incomplete_manifest_rejected) ... ok
+test_no_curve_future_pv_is_missing (test_release_qa.ReleaseChecks.test_no_curve_future_pv_is_missing) ... ok
+test_snapshot_used_once_for_metadata_and_value (test_release_qa.ReleaseChecks.test_snapshot_used_once_for_metadata_and_value) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.025s
+
+OK

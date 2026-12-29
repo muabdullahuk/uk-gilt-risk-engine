@@ -1,0 +1,1 @@
+{"base":"2022-09-22","later":"2022-09-27","value_tolerance_gbp":1,"dv01_tolerance_gbp_per_bp":0.01,"intermediate_nominal":1000000,"nominal_precision_gbp":0.01,"scenario":"steepener","tenors_years":[2,10,20],"moves_bp":[-50,0,50],"pivot_years":10,"order":"Solve two linear constraints with positive nominal, round to nearest penny, then evaluate preset shocks. Endpoints flat."}

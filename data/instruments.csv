@@ -1,0 +1,4 @@
+isin,name,type,currency,coupon_pct,frequency,redemption,issue,first,first_amount,maturity,source
+GB00BK5CVX03,0⅝% Treasury Gilt 2025,conventional,GBP,0.625,2,100,2019-07-03,2019-12-07,0.268101,2025-06-07,https://www.dmo.gov.uk/media/qbjm1cef/prosp250619.pdf
+GB00BM8Z2T38,1% Treasury Gilt 2032,conventional,GBP,1,2,100,2021-12-02,2022-01-31,0.163043,2032-01-31,https://www.dmo.gov.uk/media/1jnasbzb/prosp241121.pdf
+GB00BJQWYH73,1¼% Treasury Gilt 2041,conventional,GBP,1.25,2,100,2020-01-22,2020-04-22,0.310792,2041-10-22,https://www.dmo.gov.uk/media/0zdakr4c/prosp140120.pdf

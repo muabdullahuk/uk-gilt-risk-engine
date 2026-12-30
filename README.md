@@ -1,6 +1,19 @@
-# UK Gilt Portfolio Valuation and Risk Engine
+# UK gilt valuation and yield curve risk
 
-A local Python workstation for researching three documented conventional UK gilts. Import sterling nominal holdings, inspect cash entitlement and value a hypothetical buyer on a dated Bank of England nominal spot curve. Open **reports/Research-brief.html** in Chrome for the standalone illustrated case study. The interactive workstation runs locally.
+Two hypothetical portfolios had the same value to the nearest penny and the same sensitivity to a parallel shift in yields. When the curve steepened, their values moved in opposite directions. **The difference was £21,123.91.**
+
+| Portfolio | Initial value | Parallel DV01 | Change under steepening |
+|---|---:|---:|---:|
+| Intermediate gilt | £798,988.52 | £709.78/bp | +£3,550.47 |
+| Short and long gilts | £798,988.52 | £709.78/bp | −£17,573.45 |
+
+The long gilt lost £22,910, more than offsetting the short gilt’s £5,336 gain. A single DV01 figure concealed where the exposure sat along the curve. The calculation uses the 22 September 2022 Bank of England nominal spot curve and holds settlement fixed. Portfolio differences use unrounded values.
+
+[Walk through the calculation](docs/INTERVIEW.md) · [Inspect the valuation rows](reports/risk-attribution.csv) · [Read the validation evidence](reports/Gilt-Risk-Quality-Audit.md)
+
+The local Python workstation covers three conventional UK gilts. It lets you inspect cash flows, compare portfolios and apply custom yield shocks. For an illustrated case study without installation, download [the standalone research brief](reports/Research-brief.html) and open it locally.
+
+![Comparison of the two gilt portfolios across six interest rate scenarios](docs/example.png)
 
 ## Run from a clean checkout
 
@@ -67,7 +80,7 @@ The ledger and audit reports describe the archived release. Its numerical inputs
 | reports/risk-attribution.csv, model-choices.csv | Full-repricing and approximation differences, model sensitivity |
 | docs/sources.csv, DATA.md, data/support.csv | Source and rights register, dictionary, support matrix |
 | docs/METHODOLOGY.md, ENGINEERING.md | Conventions, risk definitions, operations and validation |
-| docs/INTERVIEW.md | Five-minute walkthrough, ten interview questions, CV and LinkedIn copy |
+| docs/INTERVIEW.md | Worked example of the matched portfolios and their exposure by maturity |
 | STATUS.md, reports/validation.json | Phase gates, outstanding scope, release checks |
 | audit/, tests/, .github/workflows/ | Re-runnable audits, unit tests, CI definition |
 
